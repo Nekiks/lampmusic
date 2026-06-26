@@ -1,0 +1,6 @@
+numpy
+PyAudio
+requests
+python-miio>=0.5.12
+cryptography
+python-dotenv
